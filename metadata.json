@@ -1,0 +1,6 @@
+{
+  "name": "PlayMela Arcade",
+  "description": "9 classic casual, sports, action, puzzle, and board games in one free entertainment arcade — purely for fun, no betting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
